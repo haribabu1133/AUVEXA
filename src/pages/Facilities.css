@@ -1,0 +1,399 @@
+
+.facilities-page {
+  background: #f8f6f0;
+  color: #252b32;
+  overflow: hidden;
+}
+
+/* HERO */
+
+.facilities-hero {
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #14243a;
+}
+
+.facilities-hero-content {
+  padding: 100px 9% 85px 12%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  color: #f8f6f0;
+}
+
+.facilities-eyebrow {
+  display: inline-block;
+  color: #168c88;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 22px;
+}
+
+.facilities-hero-content .facilities-eyebrow {
+  color: #d6b46a;
+}
+
+.facilities-hero-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(48px, 5.2vw, 72px);
+  font-weight: 500;
+  line-height: 1.13;
+  margin-bottom: 25px;
+}
+
+.facilities-hero-content h1 span {
+  color: #d6b46a;
+  font-style: italic;
+}
+
+.facilities-hero-content p {
+  max-width: 460px;
+  color: rgba(248, 246, 240, 0.75);
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.facilities-hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px 23px;
+  background: #d6b46a;
+  color: #14243a;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.facilities-hero-button:hover {
+  background: #f8f6f0;
+  transform: translateY(-3px);
+}
+
+.facilities-hero-caption {
+  margin-top: 55px;
+  color: rgba(248, 246, 240, 0.45);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.facilities-hero-image {
+  min-height: 650px;
+  overflow: hidden;
+}
+
+.facilities-hero-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 650px;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.facilities-hero-image:hover img {
+  transform: scale(1.04);
+}
+
+/* INTRODUCTION */
+
+.facilities-intro {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 115px 25px 90px;
+  text-align: center;
+}
+
+.facilities-intro h2,
+.facilities-grid-heading h2,
+.facilities-closing h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.25;
+  color: #14243a;
+}
+
+.facilities-intro p {
+  max-width: 620px;
+  margin: 22px auto 0;
+  color: #737982;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* FACILITY GRID */
+
+.facilities-grid-section {
+  padding: 55px 7% 120px;
+  background: #fff;
+}
+
+.facilities-grid-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 48px;
+}
+
+.facilities-grid-heading .facilities-eyebrow {
+  margin-bottom: 14px;
+}
+
+.facilities-grid-heading h2 {
+  font-size: clamp(32px, 3.5vw, 43px);
+}
+
+.facilities-grid-count {
+  color: #168c88;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  padding-bottom: 8px;
+}
+
+.facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #e8e8e3;
+  border-left: 1px solid #e8e8e3;
+}
+
+.facility-card {
+  min-height: 280px;
+  padding: 32px 30px;
+  position: relative;
+  border-right: 1px solid #e8e8e3;
+  border-bottom: 1px solid #e8e8e3;
+  background: #fff;
+  transition: background 0.35s ease, transform 0.35s ease;
+}
+
+.facility-card:hover {
+  background: #f8f6f0;
+  transform: translateY(-5px);
+  z-index: 1;
+}
+
+.facility-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.facility-number {
+  color: #a2a6a7;
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+}
+
+.facility-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: #e9f3f0;
+  color: #168c88;
+  border-radius: 50%;
+  transition: 0.3s ease;
+}
+
+.facility-icon svg {
+  width: 21px;
+  height: 21px;
+  stroke-width: 1.6;
+}
+
+.facility-card:hover .facility-icon {
+  background: #14243a;
+  color: #d6b46a;
+}
+
+.facility-category {
+  display: block;
+  color: #168c88;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.facility-card h3 {
+  color: #14243a;
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 600;
+  margin-bottom: 13px;
+}
+
+.facility-card p {
+  max-width: 330px;
+  color: #777e84;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.facility-card-line {
+  position: absolute;
+  bottom: 0;
+  left: 30px;
+  width: 0;
+  height: 3px;
+  background: #168c88;
+  transition: width 0.35s ease;
+}
+
+.facility-card:hover .facility-card-line {
+  width: 55px;
+}
+
+/* CLOSING SECTION */
+
+.facilities-closing {
+  margin: 90px 7%;
+  padding: 75px 8%;
+  background: #14243a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.facilities-closing .facilities-eyebrow {
+  color: #d6b46a;
+}
+
+.facilities-closing h2 {
+  color: #f8f6f0;
+  font-size: clamp(32px, 4vw, 45px);
+}
+
+.facilities-closing p {
+  color: rgba(248, 246, 240, 0.65);
+  font-size: 13px;
+  margin-top: 18px;
+  line-height: 1.8;
+}
+
+.facilities-closing > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  flex-shrink: 0;
+  padding: 17px 23px;
+  background: #d6b46a;
+  color: #14243a;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.facilities-closing > a:hover {
+  background: #fff;
+  transform: translateY(-3px);
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .facilities-hero-content {
+    padding: 75px 8%;
+  }
+
+  .facilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .facilities-grid-section {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .facilities-closing {
+    margin: 65px 5%;
+    padding: 60px 6%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .facilities-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .facilities-hero-content {
+    padding: 75px 7% 60px;
+  }
+
+  .facilities-hero-content h1 {
+    font-size: 48px;
+  }
+
+  .facilities-hero-image,
+  .facilities-hero-image img {
+    min-height: 330px;
+    height: 330px;
+  }
+
+  .facilities-hero-caption {
+    margin-top: 35px;
+  }
+
+  .facilities-intro {
+    padding: 80px 7% 65px;
+  }
+
+  .facilities-grid-section {
+    padding: 45px 6% 75px;
+  }
+
+  .facilities-grid-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 30px;
+  }
+
+  .facilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-card {
+    min-height: 245px;
+    padding: 28px 25px;
+  }
+
+  .facility-card-line {
+    left: 25px;
+  }
+
+  .facilities-closing {
+    margin: 45px 5%;
+    padding: 50px 7%;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 380px) {
+  .facilities-hero-content h1 {
+    font-size: 40px;
+  }
+
+  .facilities-intro h2 {
+    font-size: 32px;
+  }
+
+  .facility-card h3 {
+    font-size: 21px;
+  }
+}

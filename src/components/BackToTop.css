@@ -1,0 +1,33 @@
+
+.back-to-top {
+  position: fixed;
+  right: 32px;
+  bottom: 95px;
+  z-index: 9998;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #d6b46a;
+  border-radius: 50%;
+  background: #14243a;
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(20, 36, 58, 0.2);
+  transition: all 0.3s ease;
+}
+
+.back-to-top:hover {
+  background: #168c88;
+  border-color: #168c88;
+  transform: translateY(-5px);
+}
+
+@media (max-width: 600px) {
+  .back-to-top {
+    right: 20px;
+    bottom: 78px;
+    width: 43px;
+    height: 43px;
+  }
+}

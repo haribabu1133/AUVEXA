@@ -1,0 +1,514 @@
+
+.parents-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f8f6f0;
+  color: #252b32;
+}
+
+/* HERO */
+
+.parents-hero {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 55px;
+  padding: 85px 7%;
+  min-height: 600px;
+  background: #14243a;
+}
+
+.parents-hero-content {
+  max-width: 520px;
+}
+
+.parents-eyebrow {
+  display: inline-block;
+  color: #168c88;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 20px;
+}
+
+.parents-hero .parents-eyebrow {
+  color: #d6b46a;
+}
+
+.parents-hero h1 {
+  font-family: "Playfair Display", serif;
+  color: #ffffff;
+  font-size: clamp(46px, 5.3vw, 70px);
+  line-height: 1.12;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.parents-hero h1 span {
+  color: #d6b46a;
+  font-style: italic;
+}
+
+.parents-hero-content > p {
+  max-width: 440px;
+  color: #c5ced8;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.parents-hero-btn,
+.parents-contact-btn,
+.parents-closing-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 22px;
+  background: #d6b46a;
+  color: #14243a;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+  transition: 0.3s ease;
+}
+
+.parents-hero-btn:hover,
+.parents-contact-btn:hover,
+.parents-closing-actions a:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+.parents-hero-image {
+  height: 450px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px 90px 4px 4px;
+}
+
+.parents-hero-image img,
+.parents-partnership-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.parents-image-note {
+  position: absolute;
+  bottom: 22px;
+  left: 22px;
+  right: 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  background: rgba(20, 36, 58, 0.9);
+  color: #d6b46a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* INTRO */
+
+.parents-intro {
+  padding: 100px 20px 90px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.parents-intro h2 {
+  font-family: "Playfair Display", serif;
+  color: #14243a;
+  font-size: clamp(37px, 4vw, 52px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.parents-intro p {
+  max-width: 590px;
+  margin: auto;
+  color: #747b82;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* RESOURCES */
+
+.parents-resources {
+  padding: 95px 7% 110px;
+  background: #f1f0e9;
+}
+
+.parents-section-heading {
+  max-width: 650px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.parents-section-heading h2,
+.parents-faq-heading h2 {
+  font-family: "Playfair Display", serif;
+  color: #14243a;
+  font-size: clamp(35px, 4vw, 48px);
+  line-height: 1.2;
+  margin-bottom: 17px;
+}
+
+.parents-section-heading > p,
+.parents-faq-heading > p {
+  color: #747b82;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.parents-resource-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.parents-resource-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+  padding: 30px;
+  background: #ffffff;
+  border-bottom: 3px solid transparent;
+  transition: 0.3s ease;
+}
+
+.parents-resource-card:hover,
+.parents-resource-card.active {
+  transform: translateY(-6px);
+  border-bottom-color: #168c88;
+}
+
+.parents-resource-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.parents-resource-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #e5efeb;
+  color: #168c88;
+}
+
+.parents-resource-number {
+  color: #c8cfd0;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+}
+
+.parents-resource-card h3 {
+  color: #14243a;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.parents-resource-card > p {
+  color: #777f86;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.parents-resource-detail {
+  padding: 13px;
+  margin-top: 16px;
+  background: #f0f5f1;
+  color: #52645c;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.parents-resource-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: auto;
+  padding-top: 22px;
+  border: none;
+  background: transparent;
+  color: #168c88;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.parents-resource-link:hover {
+  color: #14243a;
+}
+
+/* PARTNERSHIP */
+
+.parents-partnership {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 75px;
+  padding: 105px 9%;
+  background: #ffffff;
+}
+
+.parents-partnership-image {
+  height: 470px;
+  overflow: hidden;
+  border-radius: 4px 85px 4px 4px;
+}
+
+.parents-partnership-content h2 {
+  font-family: "Playfair Display", serif;
+  color: #14243a;
+  font-size: clamp(36px, 4vw, 49px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.parents-partnership-content > p {
+  color: #747b82;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.parents-partnership-point {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 18px 0;
+  color: #414b55;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.parents-partnership-point svg {
+  color: #168c88;
+  flex-shrink: 0;
+}
+
+.parents-contact-btn {
+  margin-top: 22px;
+  background: #14243a;
+  color: #ffffff;
+}
+
+/* FAQ */
+
+.parents-faq {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: start;
+  gap: 75px;
+  padding: 100px 9%;
+  background: #e8eee9;
+}
+
+.parents-faq-heading h2 {
+  font-size: clamp(35px, 4vw, 47px);
+}
+
+.parents-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.parents-faq-item {
+  padding: 0 22px;
+  background: #ffffff;
+  border-left: 3px solid transparent;
+  transition: 0.3s ease;
+}
+
+.parents-faq-item.open {
+  border-left-color: #168c88;
+}
+
+.parents-faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+  padding: 21px 0;
+  border: none;
+  background: transparent;
+  color: #14243a;
+  text-align: left;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.parents-faq-question svg {
+  flex-shrink: 0;
+  color: #168c88;
+  transition: transform 0.3s ease;
+}
+
+.parents-faq-item.open .parents-faq-question svg {
+  transform: rotate(180deg);
+}
+
+.parents-faq-answer {
+  padding: 0 0 20px;
+}
+
+.parents-faq-answer p {
+  color: #737b82;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* CLOSING */
+
+.parents-closing {
+  padding: 90px 20px;
+  text-align: center;
+  background: #14243a;
+}
+
+.parents-closing .parents-eyebrow {
+  color: #d6b46a;
+}
+
+.parents-closing h2 {
+  font-family: "Playfair Display", serif;
+  color: #ffffff;
+  font-size: clamp(36px, 4vw, 49px);
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.parents-closing > p {
+  color: #c5ced8;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.parents-closing-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.parents-closing-actions a:nth-child(2) {
+  background: transparent;
+  border: 1px solid #d6b46a;
+  color: #d6b46a;
+}
+
+.parents-closing-actions a:nth-child(2):hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #14243a;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .parents-hero {
+    padding: 70px 5%;
+    gap: 30px;
+  }
+
+  .parents-resource-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .parents-partnership {
+    gap: 40px;
+    padding: 80px 6%;
+  }
+
+  .parents-faq {
+    gap: 40px;
+    padding: 80px 6%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .parents-hero {
+    grid-template-columns: 1fr;
+    padding: 65px 6%;
+    gap: 35px;
+  }
+
+  .parents-hero h1 {
+    font-size: 46px;
+  }
+
+  .parents-hero-image {
+    height: 320px;
+    border-radius: 4px 60px 4px 4px;
+  }
+
+  .parents-intro {
+    padding: 75px 7%;
+  }
+
+  .parents-resources {
+    padding: 75px 6%;
+  }
+
+  .parents-resource-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .parents-resource-card {
+    min-height: 250px;
+  }
+
+  .parents-partnership {
+    grid-template-columns: 1fr;
+    padding: 75px 7%;
+    gap: 35px;
+  }
+
+  .parents-partnership-image {
+    height: 320px;
+  }
+
+  .parents-faq {
+    grid-template-columns: 1fr;
+    padding: 75px 6%;
+    gap: 35px;
+  }
+
+  .parents-faq-item {
+    padding: 0 16px;
+  }
+
+  .parents-faq-question {
+    font-size: 12px;
+  }
+
+  .parents-closing {
+    padding: 75px 7%;
+  }
+
+  .parents-closing-actions {
+    flex-direction: column;
+  }
+
+  .parents-closing-actions a {
+    width: 100%;
+  }
+}
